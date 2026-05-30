@@ -1,0 +1,11 @@
+# Ignorar documentos
+PDF/
+Presentaciones/
+Word/
+*.pdf
+*.docx
+*.pptx
+
+# Ignorar archivos caché de Python
+__pycache__/
+*.pyc
